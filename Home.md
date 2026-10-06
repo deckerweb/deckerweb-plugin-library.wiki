@@ -19,4 +19,3 @@ Small plugins. Practical improvements.
 - [CHANGELOG](CHANGELOG)
 - [TESTING](TESTING)
 - [SECURITY](SECURITY)
-Welcome to the deckerweb-plugin-library wiki!
